@@ -452,6 +452,7 @@ p { margin: 0 0 1em; max-width: 66ch; }
 .form input[type="text"],
 .form input[type="email"],
 .form input[type="tel"],
+.form input[type="date"],
 .form select,
 .form textarea {
   width: 100%;
@@ -542,3 +543,8 @@ p { margin: 0 0 1em; max-width: 66ch; }
 .on-red .btn { background: transparent; color: var(--paper); border-color: var(--paper); }
 .on-red .btn:hover { background: var(--paper); color: var(--red); }
 .on-red :focus-visible { outline-color: var(--ink); }
+
+/* Booking page */
+.goals.two { grid-template-columns: 1fr 1fr; }
+.form input[type="date"] { min-height: 52px; -webkit-appearance: none; appearance: none; }
+[hidden] { display: none !important; }

@@ -548,3 +548,7 @@ p { margin: 0 0 1em; max-width: 66ch; }
 .goals.two { grid-template-columns: 1fr 1fr; }
 .form input[type="date"] { min-height: 52px; -webkit-appearance: none; appearance: none; }
 [hidden] { display: none !important; }
+
+/* Short tables (2 or 3 columns) fit a phone without sideways scrolling */
+table.log.fit { min-width: 0; width: 100%; }
+table.log.fit th, table.log.fit td { white-space: normal; }
